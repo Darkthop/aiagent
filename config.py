@@ -1,0 +1,1 @@
+MAX_CHARS = 10000 # To be read from a file
